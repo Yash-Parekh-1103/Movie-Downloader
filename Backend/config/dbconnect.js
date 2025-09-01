@@ -1,0 +1,15 @@
+const { log } = require("console");
+const mongoose = require("mongoose");
+const dbConnect = async () => {
+    try {
+
+        await mongoose.connect("mongodb+srv://Yash-Parekh-1103:Yash1103@yash1103.nwbrygb.mongodb.net/?retryWrites=true&w=majority&appName=Yash1103");
+        
+    } catch (error) {
+        console.log("Connection Failed");
+        
+    }
+    
+}
+
+module.exports = dbConnect;
